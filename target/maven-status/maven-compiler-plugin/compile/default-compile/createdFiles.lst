@@ -1,0 +1,14 @@
+com\voting\model\Vote.class
+com\voting\servlet\LogoutServlet.class
+com\voting\util\HibernateUtil.class
+com\voting\servlet\ResultServlet.class
+com\voting\servlet\LoginServlet.class
+com\voting\servlet\RegisterServlet.class
+com\voting\dao\VoterDAO.class
+com\voting\model\Voter.class
+com\voting\service\VotingService.class
+com\voting\dao\CandidateDAO.class
+com\voting\dao\VoteDAO.class
+com\voting\servlet\VoteServlet.class
+com\voting\servlet\AdminServlet.class
+com\voting\model\Candidate.class
